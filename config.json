@@ -3,7 +3,7 @@
         "LogWebhook": ""
     },
     "Spamming": {
-        "SpamSpeed": 1000
+        "SpamSpeed": 1500
     },
     "Deleting": {
         "Delete": false,
